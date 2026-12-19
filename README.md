@@ -1,5 +1,7 @@
 # radiosonda_PIcaro — Laboratorios didácticos de LoRaWAN con LR1110 y ChirpStack
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25429095.svg)](https://doi.org/10.5281/zenodo.25429095)
+
 > ⚠️ **Fork educativo no oficial.** Este repositorio es un **derivado (fork)** de
 > [**LoRa Basics Modem (SWL2001)**](https://github.com/Lora-net/SWL2001) de **Semtech Corporation**,
 > con fines **exclusivamente didácticos**. **No es un producto de Semtech** y **no está afiliado a,
