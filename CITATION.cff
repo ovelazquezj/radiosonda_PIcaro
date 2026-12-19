@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. The firmware is a derivative of Semtech LoRa Basics Modem (SWL2001)."
+type: software
+title: "radiosonda_PIcaro: educational LoRaWAN nodes on Semtech LoRa Basics Modem"
+abstract: >-
+  Unofficial educational derivative of Semtech LoRa Basics Modem (SWL2001): LoRaWAN nodes with Semtech LR1110 (LoRa Edge) and BMP280, and TTGO/ESP32 boards, provisioned on ChirpStack v4, with hands-on exercises on GNSS geolocation, OTAA, sensor uplinks and dashboards. The firmware keeps Semtech's Clear BSD License; the educational documentation is licensed CC BY 4.0 (see LICENSE-CC-BY-4.0.md).
+authors:
+  - family-names: "Velazquez Juarez"
+    given-names: "Omar Francisco"
+    orcid: "https://orcid.org/0009-0000-0741-7237"
+  - name: "Semtech Corporation"
+    website: "https://github.com/Lora-net/SWL2001"
+repository-code: "https://github.com/ovelazquezj/radiosonda_PIcaro"
+version: "1.0.0"
+license: BSD-3-Clause-Clear
+keywords:
+  - "LoRaWAN"
+  - "LoRa Basics Modem"
+  - "LR1110"
+  - "ChirpStack"
+  - "GNSS"
+  - "radiosonde"
+  - "education"
+references:
+  - type: software
+    title: "LoRa Basics Modem (SWL2001)"
+    authors:
+      - name: "Semtech Corporation"
+    repository-code: "https://github.com/Lora-net/SWL2001"
+    version: "v4.9.0"
+    license: BSD-3-Clause-Clear
