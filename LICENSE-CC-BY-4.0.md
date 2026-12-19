@@ -5,7 +5,7 @@ Este archivo cubre **el material educativo y de documentación original** de **r
 
 ## Obra y atribución
 
-**El material educativo de radiosonda_PIcaro** © 2025–2026 por **Omar Velazquez
+**El material educativo de radiosonda_PIcaro** © 2025–2026 por **Omar Francisco Velázquez Juárez
 \<ovelazquezj@gmail.com\>** está licenciado bajo **Creative Commons Attribution 4.0 International
 (CC BY 4.0)**.
 
@@ -37,6 +37,6 @@ El contenido **original** de documentación y enseñanza creado para este proyec
 
 Al reutilizar el material educativo, incluye una atribución como esta:
 
-> «*radiosonda_PIcaro*» por **Omar Velazquez** — licenciado bajo **CC BY 4.0**
+> «*radiosonda_PIcaro*» por **Omar Francisco Velázquez Juárez** — licenciado bajo **CC BY 4.0**
 > (<https://creativecommons.org/licenses/by/4.0/>). Basado en *LoRa Basics Modem (SWL2001)* de
 > Semtech Corporation (The Clear BSD License).
