@@ -618,4 +618,4 @@ estaba apagado, el gateway se recupera solo cuando vuelve.
 > *El firmware del gateway se basa en One Channel Hub © Semtech (Clear BSD).*
 
 ---
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_

@@ -46,4 +46,4 @@ Tabla `telemetry` en SQLite (una fila por uplink): metadatos de enlace + todos l
 - 🏠 [Índice de la Wiki](Home) · ⬅️ [Ejercicio 09](Ejercicio-09-Radiosonda-PICARO-Full)
 - 📂 [Código del ejercicio 10](https://github.com/ovelazquezj/radiosonda_PIcaro/tree/master/specs/exercises/10_dashboard-tkinter)
 
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_

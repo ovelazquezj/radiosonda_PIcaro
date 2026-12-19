@@ -92,4 +92,4 @@ RST 21, **Vext GPIO36 activo en bajo**) son iguales. Todo vive en `board_heltec.
 > ◀ [Ejercicio 11 — Dashboard contra servidor remoto](Ejercicio-11-Dashboard-Servidor-Remoto)
 
 ---
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_

@@ -63,7 +63,7 @@ encima de ese trabajo.
 
 > 📄 **Licencia del material educativo:** el contenido didáctico de esta Wiki y del repositorio
 > (documentación) está licenciado bajo **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
-> © **Omar Velazquez**. El **código** permanece bajo **Clear BSD** (© Semtech). Detalle en
+> © **Omar Francisco Velázquez Juárez**. El **código** permanece bajo **Clear BSD** (© Semtech). Detalle en
 > [`LICENSE-CC-BY-4.0.md`](https://github.com/ovelazquezj/radiosonda_PIcaro/blob/master/LICENSE-CC-BY-4.0.md).
 
 > **No es un producto de Semtech** y **no está afiliado a, patrocinado por ni respaldado por

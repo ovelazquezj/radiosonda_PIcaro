@@ -315,7 +315,7 @@ Este es un **banco de pruebas de red local**. Riesgos conocidos y su mitigación
   [`artifacts/LICENSE-one_channel_hub.txt`](https://github.com/ovelazquezj/radiosonda_PIcaro/blob/master/specs/exercises/14_heltec-v4-gateway-1canal/artifacts/LICENSE-one_channel_hub.txt), como exige para la
   redistribución de binarios. El parche conserva los avisos de copyright de los archivos que modifica.
 - ChirpStack: © Orne Brocaar, **MIT**.
-- Esta documentación: **CC BY 4.0** © Omar Velazquez.
+- Esta documentación: **CC BY 4.0** © Omar Francisco Velázquez Juárez.
 
 ## 10. Referencias
 
@@ -373,4 +373,4 @@ configuración o el canal). Probado en Windows con ESP-IDF 5.5.2.
 > 📁 **Archivos:** [`specs/exercises/14_heltec-v4-gateway-1canal/`](https://github.com/ovelazquezj/radiosonda_PIcaro/tree/master/specs/exercises/14_heltec-v4-gateway-1canal) · 🔧 [Guía paso a paso](How-To-Banco-de-pruebas-local-Heltec-V4) · 📟 [Ejercicio 14](Ejercicio-14-Banco-de-pruebas-Heltec-V4)
 
 ---
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_

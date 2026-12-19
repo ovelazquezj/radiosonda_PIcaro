@@ -86,4 +86,4 @@ El codec **omite** los campos "no hay", así el dashboard sabe qué sensores est
 > ◀ [Ejercicio 12 — Join OTAA con Heltec LoRa 32](Ejercicio-12-Heltec-LoRa32-Join)
 
 ---
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_

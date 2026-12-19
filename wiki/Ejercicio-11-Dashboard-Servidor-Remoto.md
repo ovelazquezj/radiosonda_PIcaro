@@ -51,4 +51,4 @@ tiene su propio almacenamiento local.
 Distinguir un fallo de **TLS** de uno de **credenciales** es la habilidad práctica de este ejercicio.
 
 ---
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_

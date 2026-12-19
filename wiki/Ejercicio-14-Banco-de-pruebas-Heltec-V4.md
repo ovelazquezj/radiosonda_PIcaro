@@ -56,4 +56,4 @@ BW 125 kHz** (= DR0 de la radiosonda) · downlinks en cualquier frecuencia/SF qu
 > ◀ [Ejercicio 13 — Estación meteo con CubeCell](Ejercicio-13-CubeCell-Estacion-Meteo)
 
 ---
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_

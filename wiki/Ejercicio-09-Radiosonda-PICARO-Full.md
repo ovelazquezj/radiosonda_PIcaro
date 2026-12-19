@@ -104,4 +104,4 @@ Registra **una fila por ciclo aunque NO haya join/enlace** (independiente de LoR
 - 🏠 [Índice de la Wiki](Home) · ⬅️ [Ejercicio 08](Ejercicio-08-Radiosonda-PICARO)
 - 📂 [Código del ejercicio 09](https://github.com/ovelazquezj/radiosonda_PIcaro/tree/master/specs/exercises/09_radiosonda_picaro_full)
 
-_Docs © Omar Velazquez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
+_Docs © Omar Francisco Velázquez Juárez · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)_
